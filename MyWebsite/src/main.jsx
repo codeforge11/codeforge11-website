@@ -64,10 +64,13 @@ function App() {
 
       <div className="appContent">
         <AboutMeS />
+
         <FavoriteTechnology />
+
         <Techs />
 
         <MyCertificatesSection />
+
         <MyProjects />
 
         <Footer />
