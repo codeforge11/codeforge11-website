@@ -2,21 +2,19 @@ import { StrictMode, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ParticlesProvider } from '@tsparticles/react'
 
-//Code import:
-import { NavSection } from './scripts/data'
-
-import Navbar from './scripts/sites/header'
-
+//Sections:
+import FavoriteTechnology from './scripts/sites/favTech'
 import AboutMeS from './scripts/sites/aboutMe'
+import Techs from './scripts/sites/myTech'
 import MyCertificatesSection from './scripts/sites/myCertificates'
 import MyProjects from './scripts/sites/myProjects'
 import Footer from './scripts/sites/footer'
 
-import Techs from './scripts/sites/myTech'
-import FavoriteTechnology from './scripts/sites/favTech'
+import Navbar from './scripts/sites/header'
+
+import { NavSection } from './scripts/data'
 
 import BackgroundEffect from './scripts/atoms/BackgroundEffect'
-
 import ParticlesInit from './scripts/atoms/particlesEngine'
 
 //Styles:
