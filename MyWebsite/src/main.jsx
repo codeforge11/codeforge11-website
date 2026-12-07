@@ -32,18 +32,28 @@ function App() {
   const [activeSection, setActiveSection] = useState('AboutMe')
 
   useEffect(() => {
-    const obs = new IntersectionObserver(
-      entries => entries.forEach(({ isIntersecting, target }) => {
-        if (isIntersecting) setActiveSection(target.id)
-      }),
-      { threshold: 0.3 }
-    )
-    NavSection
-      .map(({ id }) => document.getElementById(id))
-      .filter(Boolean)
-      .forEach(element => obs.observe(element))
+    // Create an observer to track when sections enter the viewport
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        // Update active section when a section becomes visible
+        if (entry.isIntersecting) {
+          setActiveSection(entry.target.id)
+        }
+      })
+    }, { threshold: 0.3 })
 
-    return () => obs.disconnect()
+    // Find and observe each section element in the DOM
+    NavSection.forEach((section) => {
+      const element = document.getElementById(section.id)
+      if (element) {
+        observer.observe(element)
+      }
+    })
+
+    // Clean up and stop observing when the component unmounts
+    return () => {
+      observer.disconnect()
+    }
   }, [])
 
   return (
