@@ -10,7 +10,7 @@ export const AboutMe = {
 
 export const favTech = [
   {
-    name: 'Go/Golang',
+    name: 'Golang',
     reason: 'My primary language for building fast, scalable backend systems and the one I use for desktop applications.',
     color: '#00ACD7',
     icon: 'GO',
@@ -64,11 +64,13 @@ export const myTech = [
   { name: 'C#',   cat: 'Languages', level: 1 },
   { name: 'Ruby', cat: 'Languages', level: 1 },
   { name: 'PHP',  cat: 'Languages', level: 2 },
-  {name: 'Rust',cat:'Languages',level:1},
+  { name: 'Rust', cat: 'Languages', level: 1 },
+  {name:'Kotlin',cat:'Languages',level:1},
 
 //Libs and frameworks
   { name: 'React',       cat: 'Libraries & Frameworks', level: 3 },
-  { name: 'Svelte',      cat: 'Libraries & Frameworks', level: 2 },
+  { name: 'Svelte', cat: 'Libraries & Frameworks', level: 2 },
+  {name:'QT',cat:'Libraries & Frameworks',level:3},
 
 //LLms
   { name: 'ChatGPT',       cat: 'LLM Technologies', level: 5 },
