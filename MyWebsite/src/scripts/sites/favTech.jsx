@@ -3,7 +3,7 @@ import { favTech } from "../data"
 import { SectionLabel } from "../atoms/atoms"
 
 const techClass = {
-  'Go/Golang': 'go',
+  Golang: 'go',
   Docker: 'docker',
   Gin: 'gin',
   Qt: 'qt',
