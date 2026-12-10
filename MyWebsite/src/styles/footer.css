@@ -22,5 +22,14 @@ footerElement {
     border-bottom: 0.0625rem solid #00ff8844;
 }
 
-@media (min-width: 48rem) { .footer { padding: 2.5rem 3rem; } }
-@media (min-width: 75rem) { .footer { padding: 2.5rem 6rem; } }
+@media (min-width: 48rem) {
+    .footer {
+        padding: 2.5rem 3rem;
+    }
+}
+
+@media (min-width: 75rem) {
+    .footer {
+        padding: 2.5rem 6rem;
+    }
+}
